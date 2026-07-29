@@ -2,9 +2,6 @@ import os
 import sys
 
 if sys.platform == "win32":
-    # Some CUDA installs keep runtime DLLs in a bin\x64 folder instead of
-    # bin. That folder is not always on PATH, so pycuda can fail to load.
-    # This adds both folders before the import so it works either way.
     cuda_path = os.environ.get("CUDA_PATH")
     if cuda_path:
         for sub in ("bin", os.path.join("bin", "x64")):
