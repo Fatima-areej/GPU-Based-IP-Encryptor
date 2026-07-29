@@ -1,0 +1,11 @@
+secret.key
+*.log
+*.pcap
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.vscode/
+.idea/
+Thumbs.db
